@@ -36,7 +36,7 @@
     "release": "git push --follow-tags origin main && pnpm publish --access public --provenance"
   },
   "devDependencies": {
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.10",
     "@typescript-eslint/parser": "8.74.0",
     "@typescript-eslint/rule-tester": "8.74.0",
     "eslint": "10.15.0",
